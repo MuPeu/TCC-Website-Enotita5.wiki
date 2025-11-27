@@ -4,6 +4,17 @@
 
 <hr>
 
+<h2 align=center>Integrantes</h2>
+<ul>
+  <li>Gustavo da Silva Rezende</li>
+  <li>João Paulo B.P. de Carvalho Filho</li>
+  <li>Lucas Soares de Araujo</li>
+  <li>Matheus Henrique Galindo Campos</li>
+  <li>Murilo Rangel de França</li>
+</ul>
+
+<hr>
+
 <h2>📌 Propósito do Site</h2>
 <p>Este site funciona como representação web estática da proposta da Mostra Cultural, reunindo textos, estilos e interatividade básica, sem dependências externas complexas. É ideal para visualização em navegadores e fácil de hospedar (ex: GitHub Pages).</p>
 
