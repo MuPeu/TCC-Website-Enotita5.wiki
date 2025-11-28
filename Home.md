@@ -8,7 +8,7 @@
         <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki/%F0%9F%8F%A2-Sobre-o-Projeto">Sobre o Projeto</a></li>
         <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki/%F0%9F%A7%A9-Tecnologias-Utilizadas">Tecnologias Utilizadas</a></li>
         <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki/%F0%9F%8E%A8-Design-e-Estilos-(CSS)">Design e Estilos (CSS)</a></li>
-        <li><a href="#">Comportamento (JS)</a></li>
+        <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki/%E2%9A%99%EF%B8%8F-Comportamento-(JS)">Comportamento (JS)</a></li>
         <li><a href="#">Publicação / Deploy</a></li>
         <li><a href="#">Changelog</a></li>
         <li><a href="#">Créditos</a></li>
