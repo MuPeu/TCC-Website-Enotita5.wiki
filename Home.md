@@ -4,7 +4,7 @@
 <nav>
 <ul>
         <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki">Home da Wiki</a></li>
-        <li><a href="#">Estrutura de Pastas</a></li>
+        <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki/%F0%9F%93%81-Estrutura-de-Pastas">Estrutura de Pastas</a></li>
         <li><a href="#">Design e Estilos (CSS)</a></li>
         <li><a href="#">Comportamento (JS)</a></li>
         <li><a href="#">Publicação / Deploy</a></li>
