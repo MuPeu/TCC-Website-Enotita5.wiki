@@ -2,7 +2,7 @@
   <nav>
     <h1 align=center>TCC — Enotita 5</h1>
     <ul>
-      <li><a href="#">Home</a></li>
+      <li><a href="https://github.com/MuPeu/TCC-Website-Enotita5/wiki">Home</a></li>
     </ul>
   </nav>
 </header>
